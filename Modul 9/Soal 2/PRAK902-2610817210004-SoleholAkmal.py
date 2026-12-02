@@ -1,0 +1,10 @@
+print()
+list = list(map(int, input().split(" ")))
+list.sort()
+
+print()
+print(f"Nilai urut : {list}")
+print(f"Tertinggi : {max(list)}")
+print(f"Terendah : {min(list)}")
+print(f"Rata-rata : {(sum(list) / len(list)):.2f}")
+print()
